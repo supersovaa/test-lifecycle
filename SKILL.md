@@ -7,6 +7,15 @@ description: Use when planning, introducing, maintaining, reviewing, or retiring
 
 Use settled requirements and product design for expected behavior. When work affects a test or its explanation, apply the rules for its current lifecycle stage, including transfer of documentation ownership and retention or retirement when due.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 計画 | テストの役割と維持範囲を計画する |
+| テスト・検証 | テストを導入・保守・撤去する |
+| レビュー | テストの役割と維持範囲をレビューする |
+| 文書の作成・改訂 | テストの役割と保証を文書化する |
+
 ## Assign written accountability
 
 Give every test a concise written explanation of its purpose, expected result, verification method, and lifecycle classification.
